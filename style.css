@@ -1,0 +1,68 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+header {
+    background-color: #e65100;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #e65100;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #e65100;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    background-color: #bf360c;
+}
+
+.restaurant {
+    background-color: #fff3e0;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border-left: 5px solid #e65100;
+}
+
+#errorMessage {
+    color: red;
+    margin-top: 10px;
+}
+
+footer {
+    background-color: #e65100;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
