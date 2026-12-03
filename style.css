@@ -65,4 +65,9 @@ footer {
     text-align: center;
     padding: 15px;
     margin-top: 30px;
+    .restaurant:hover {
+    background-color: #ffe0b2;
+    transform: scale(1.01);
+    transition: 0.3s;
+}
 }
